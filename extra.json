@@ -1,0 +1,315 @@
+{
+ "nome": "TSX",
+ "contato": "Gabriel e Matheus",
+ "passos": [
+  {
+   "t": "Contrato assinado",
+   "d": "Assinado por Gabriel e Bea em 30/11 ✦",
+   "status": "feito"
+  },
+  {
+   "t": "Pagamento + pasta do Drive",
+   "d": "Pagamento feito e pasta compartilhada ✓",
+   "status": "feito"
+  },
+  {
+   "t": "Acesso ao Instagram",
+   "d": "Acesso liberado pra análise das métricas ✓",
+   "status": "feito"
+  },
+  {
+   "t": "Análise do briefing",
+   "d": "Estudo da marca, público, tom e concorrentes concluído ✓",
+   "status": "feito"
+  },
+  {
+   "t": "Produção",
+   "d": "Semana de 14 a 18/12: 3 conteúdos aprovados, 2 reels ajustados como você pediu e o carrossel do imposto das big techs para aprovar. A próxima semana chega até sexta para aprovação.",
+   "status": "agora"
+  },
+  {
+   "t": "Primeira reunião · 08/12",
+   "d": "Apresento a edição dos vídeos, o design dos carrosséis e o calendário completo de janeiro e fevereiro. Ajustamos tudo juntos",
+   "status": "proximo"
+  }
+ ],
+ "reuniao": {
+  "data": "2026-12-08",
+  "hora": "",
+  "texto": "Apresento a edição dos vídeos, o design dos carrosséis e o calendário completo de janeiro e fevereiro"
+ },
+ "meses": [
+  "2026-12",
+  "2027-01",
+  "2027-02"
+ ],
+ "videos": [
+  {
+   "titulo": "A mentalidade que o fabricante precisa ter pra começar no marketplace",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-14",
+   "arquivo": "reels/g2/dk-08-mentalidade.mp4",
+   "capa": "reels/g2/dk-08-mentalidade-capa.jpg",
+   "legenda": "A mentalidade que o fabricante precisa ter pra começar no marketplace\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovado"
+  },
+  {
+   "titulo": "Minha rotina cuidando de confecções no marketplace",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-15",
+   "arquivo": "reels/g2/rotina-v2.mp4",
+   "capa": "reels/g2/rotina-v2-capa.jpg",
+   "legenda": "Minha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas.",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-17",
+   "arquivo": "reels/g2/cortador-v2.mp4",
+   "capa": "reels/g2/cortador-v2-capa.jpg",
+   "legenda": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo.",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "O cliente final não quer mais ir ao shopping. Ele compra no TikTok",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-18",
+   "arquivo": "reels/g2/tsx-11-cliente-final.mp4",
+   "capa": "reels/g2/tsx-11-cliente-final-capa.jpg",
+   "legenda": "O cliente final não quer mais ir ao shopping. Ele compra no TikTok\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovado"
+  }
+ ],
+ "feed": [
+  {
+   "data": "2026-12-14",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "A mentalidade que o fabricante precisa ter pra começar no marketplace",
+   "img": "reels/g2/dk-08-mentalidade-capa.jpg",
+   "video": "reels/g2/dk-08-mentalidade.mp4",
+   "legenda": "Semana 1 · segunda, 14/12\n\nA mentalidade que o fabricante precisa ter pra começar no marketplace\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovado"
+  },
+  {
+   "data": "2026-12-15",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Minha rotina cuidando de confecções no marketplace",
+   "img": "reels/g2/rotina-v2-capa.jpg",
+   "video": "reels/g2/rotina-v2.mp4",
+   "legenda": "Semana 1 · terça, 15/12\n\nMinha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas.",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-16",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "O degrau dos R$ 80 na Shopee",
+   "img": "feed/dez-degrau-1.jpg",
+   "slides": [
+    "feed/dez-degrau-2.jpg",
+    "feed/dez-degrau-3.jpg",
+    "feed/dez-degrau-4.jpg",
+    "feed/dez-degrau-5.jpg",
+    "feed/dez-degrau-6.jpg",
+    "feed/dez-degrau-7.jpg"
+   ],
+   "legenda": "Semana 1 · quarta, 16/12\n\nCobrar 1 centavo a mais pode te fazer ganhar R$ 6,69 a menos. Parece mentira, mas é a tabela da Shopee.\n\nPeça a R$ 79,99: você recebe R$ 59,49.\nPeça a R$ 80,00: você recebe R$ 52,80.\n\nIsso acontece porque a taxa muda quando o preço passa de R$ 80. E o preço só volta a compensar a partir de R$ 87,78.\n\nArrasta pro lado que a gente mostra a tabela e como não cair nesse degrau.\n\n(Conta feita pra vendedor com CNPJ, sem imposto, frete e custo da peça.)\n\nQuer a conta feita com as suas peças? Chama a gente no direct.\n\n#shopee #precificacao #confeccao #marketplace",
+   "status": "Aprovado"
+  },
+  {
+   "data": "2026-12-17",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online",
+   "img": "reels/g2/cortador-v2-capa.jpg",
+   "video": "reels/g2/cortador-v2.mp4",
+   "legenda": "Semana 1 · quinta, 17/12\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo.",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-18",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "O cliente final não quer mais ir ao shopping. Ele compra no TikTok",
+   "img": "reels/g2/tsx-11-cliente-final-capa.jpg",
+   "video": "reels/g2/tsx-11-cliente-final.mp4",
+   "legenda": "Semana 1 · sexta, 18/12\n\nO cliente final não quer mais ir ao shopping. Ele compra no TikTok\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovado"
+  },
+  {
+   "data": "2026-12-18",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Imposto das big techs: o que chega na sua loja",
+   "img": "feed/dez-cide-1.jpg",
+   "slides": [
+    "feed/dez-cide-2.jpg",
+    "feed/dez-cide-3.jpg",
+    "feed/dez-cide-4.jpg",
+    "feed/dez-cide-5.jpg",
+    "feed/dez-cide-6.jpg",
+    "feed/dez-cide-7.jpg"
+   ],
+   "legenda": "Semana 1 · sexta, 18/12\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nManda MARGEM no direct e a TSX calcula a margem de 5 peças suas, de graça.",
+   "status": "Aprovação"
+  }
+ ],
+ "links": [],
+ "slots": [],
+ "perfis": [
+  {
+   "id": "Tizzefy",
+   "nome": "TSX",
+   "handle": "",
+   "meta": "3 carrosséis por semana",
+   "cor": "#6B1A38"
+  },
+  {
+   "id": "Gabriel",
+   "nome": "Gabriel",
+   "handle": "@gabrielgomesecom",
+   "meta": "4 reels por semana",
+   "cor": "#B65B6C"
+  }
+ ],
+ "briefing": [
+  {
+   "p": "Perfil do Gabriel",
+   "r": "@gabrielgomesecom"
+  },
+  {
+   "p": "Se sua marca fosse um emoji",
+   "r": "🚀"
+  },
+  {
+   "p": "Concorrentes diretos e indiretos",
+   "r": "@agencia.xtreme · @calebementor · @grupotgassessoria · @gabrielbertitg · @turbodigitaloficial · @eu.samuelgarcia · @felipesantosae · @kaiquearakelian · @cristian.seller · @upfy.ecom · @agencia.integracomm"
+  },
+  {
+   "p": "Marcas que admira ou se inspira",
+   "r": "@mamba_digital"
+  },
+  {
+   "p": "O que gostaria de aplicar do que vê nos concorrentes",
+   "r": "Mais presença e autoridade"
+  },
+  {
+   "p": "Como gostaria que vissem a marca",
+   "r": "Top Seller, especialistas em acelerar fabricantes de moda nos marketplaces"
+  },
+  {
+   "p": "O que deseja que sintam ao entrar em contato",
+   "r": "Autoridade no mercado"
+  },
+  {
+   "p": "Público principal",
+   "r": "Homens e mulheres de 25 a 50 anos, empresários, donos de confecção e marcas de atacado de moda"
+  },
+  {
+   "p": "Onde esse público está",
+   "r": "Instagram"
+  },
+  {
+   "p": "Tom de comunicação",
+   "r": "Linguagem séria, com a linguagem do dia a dia deles"
+  },
+  {
+   "p": "Principal objetivo com as redes",
+   "r": "Gerar leads"
+  },
+  {
+   "p": "Como quer ser visto no Instagram",
+   "r": "Autoridade em marketplaces para fabricantes de moda"
+  },
+  {
+   "p": "Conteúdo de trend e humor",
+   "r": "Podemos testar em uma pequena quantidade"
+  }
+ ],
+ "contrato": "docs/contrato-tizzefy.pdf",
+ "calendario": [
+  {
+   "data": "2026-12-14",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "A mentalidade que o fabricante precisa ter pra começar no marketplace",
+   "status": "Aprovado",
+   "img": "reels/g2/dk-08-mentalidade-capa.jpg",
+   "video": "reels/g2/dk-08-mentalidade.mp4",
+   "legenda": "Semana 1 · segunda, 14/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nA mentalidade que o fabricante precisa ter pra começar no marketplace\n\nSugestão: publicar em collab com a @topsellerdigital"
+  },
+  {
+   "data": "2026-12-15",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Minha rotina cuidando de confecções no marketplace",
+   "status": "Aprovação",
+   "img": "reels/g2/rotina-v2-capa.jpg",
+   "video": "reels/g2/rotina-v2.mp4",
+   "legenda": "Semana 1 · terça, 15/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nMinha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas."
+  },
+  {
+   "data": "2026-12-16",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "O degrau dos R$ 80 na Shopee",
+   "status": "Aprovado",
+   "img": "feed/dez-degrau-1.jpg",
+   "slides": [
+    "feed/dez-degrau-2.jpg",
+    "feed/dez-degrau-3.jpg",
+    "feed/dez-degrau-4.jpg",
+    "feed/dez-degrau-5.jpg",
+    "feed/dez-degrau-6.jpg",
+    "feed/dez-degrau-7.jpg"
+   ],
+   "legenda": "Semana 1 · quarta, 16/12 · Carrossel (7 slides)\n\nLEGENDA\n\nCobrar 1 centavo a mais pode te fazer ganhar R$ 6,69 a menos. Parece mentira, mas é a tabela da Shopee.\n\nPeça a R$ 79,99: você recebe R$ 59,49.\nPeça a R$ 80,00: você recebe R$ 52,80.\n\nIsso acontece porque a taxa muda quando o preço passa de R$ 80. E o preço só volta a compensar a partir de R$ 87,78.\n\nArrasta pro lado que a gente mostra a tabela e como não cair nesse degrau.\n\n(Conta feita pra vendedor com CNPJ, sem imposto, frete e custo da peça.)\n\nQuer a conta feita com as suas peças? Chama a gente no direct.\n\n#shopee #precificacao #confeccao #marketplace"
+  },
+  {
+   "data": "2026-12-17",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online",
+   "status": "Aprovação",
+   "img": "reels/g2/cortador-v2-capa.jpg",
+   "video": "reels/g2/cortador-v2.mp4",
+   "legenda": "Semana 1 · quinta, 17/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo."
+  },
+  {
+   "data": "2026-12-18",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "O cliente final não quer mais ir ao shopping. Ele compra no TikTok",
+   "status": "Aprovado",
+   "img": "reels/g2/tsx-11-cliente-final-capa.jpg",
+   "video": "reels/g2/tsx-11-cliente-final.mp4",
+   "legenda": "Semana 1 · sexta, 18/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nO cliente final não quer mais ir ao shopping. Ele compra no TikTok\n\nSugestão: publicar em collab com a @topsellerdigital"
+  },
+  {
+   "data": "2026-12-18",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Imposto das big techs: o que chega na sua loja",
+   "status": "Aprovação",
+   "img": "feed/dez-cide-1.jpg",
+   "slides": [
+    "feed/dez-cide-2.jpg",
+    "feed/dez-cide-3.jpg",
+    "feed/dez-cide-4.jpg",
+    "feed/dez-cide-5.jpg",
+    "feed/dez-cide-6.jpg",
+    "feed/dez-cide-7.jpg"
+   ],
+   "legenda": "Semana 1 · sexta, 18/12 · Carrossel (7 slides)\n\nLEGENDA\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nManda MARGEM no direct e a TSX calcula a margem de 5 peças suas, de graça."
+  }
+ ],
+ "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
+ "briefingNota": "Algumas perguntas sobre a história da marca ficaram em branco. A gente completa juntos na reunião ✦"
+}
