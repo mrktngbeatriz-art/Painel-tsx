@@ -62,7 +62,7 @@
    "arquivo": "reels/g2/rotina-v2.mp4",
    "capa": "reels/g2/rotina-v2-capa.jpg",
    "legenda": "Minha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas.",
-   "status": "Aprovação"
+   "status": "Aprovado"
   },
   {
    "titulo": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online",
@@ -71,7 +71,7 @@
    "data": "2026-12-17",
    "arquivo": "reels/g2/cortador-v2.mp4",
    "capa": "reels/g2/cortador-v2-capa.jpg",
-   "legenda": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo.",
+   "legenda": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado de novo: os textos das dicas subiram, para não ficarem embaixo dos botões do Instagram.",
    "status": "Aprovação"
   },
   {
@@ -104,7 +104,7 @@
    "img": "reels/g2/rotina-v2-capa.jpg",
    "video": "reels/g2/rotina-v2.mp4",
    "legenda": "Semana 1 · terça, 15/12\n\nMinha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas.",
-   "status": "Aprovação"
+   "status": "Aprovado"
   },
   {
    "data": "2026-12-16",
@@ -130,7 +130,7 @@
    "tema": "Fui cortador no Brás. Isso me ensinou 4 coisas sobre vender online",
    "img": "reels/g2/cortador-v2-capa.jpg",
    "video": "reels/g2/cortador-v2.mp4",
-   "legenda": "Semana 1 · quinta, 17/12\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo.",
+   "legenda": "Semana 1 · quinta, 17/12\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado de novo: os textos das dicas subiram, para não ficarem embaixo dos botões do Instagram.",
    "status": "Aprovação"
   },
   {
@@ -157,8 +157,8 @@
     "feed/dez-cide-6.jpg",
     "feed/dez-cide-7.jpg"
    ],
-   "legenda": "Semana 1 · sexta, 18/12\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nManda MARGEM no direct e a TSX calcula a margem de 5 peças suas, de graça.",
-   "status": "Aprovação"
+   "legenda": "Semana 1 · sexta, 18/12\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nQuanto o novo imposto irá te custar? Comente MARGEM que um de nossos especialistas da TSX fará uma análise completa da sua operação, produtos, precificação e margem.",
+   "status": "Aprovado"
   }
  ],
  "links": [],
@@ -250,7 +250,7 @@
    "perfil": "Gabriel",
    "formato": "Reels",
    "tema": "Minha rotina cuidando de confecções no marketplace",
-   "status": "Aprovação",
+   "status": "Aprovado",
    "img": "reels/g2/rotina-v2-capa.jpg",
    "video": "reels/g2/rotina-v2.mp4",
    "legenda": "Semana 1 · terça, 15/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nMinha rotina cuidando de confecções no marketplace\n\nAjustado: vídeos da visita à operação no Brás, sem carro, almoço, escritório ou legendas inventadas."
@@ -280,7 +280,7 @@
    "status": "Aprovação",
    "img": "reels/g2/cortador-v2-capa.jpg",
    "video": "reels/g2/cortador-v2.mp4",
-   "legenda": "Semana 1 · quinta, 17/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado: um gancho só, rápido, e a primeira dica já no primeiro segundo."
+   "legenda": "Semana 1 · quinta, 17/12 · Reels @gabrielgomesecom\n\nLEGENDA\n\nFui cortador no Brás. Isso me ensinou 4 coisas sobre vender online.\n\nAjustado de novo: os textos das dicas subiram, para não ficarem embaixo dos botões do Instagram."
   },
   {
    "data": "2026-12-18",
@@ -297,7 +297,7 @@
    "perfil": "Tizzefy",
    "formato": "Carrossel",
    "tema": "Imposto das big techs: o que chega na sua loja",
-   "status": "Aprovação",
+   "status": "Aprovado",
    "img": "feed/dez-cide-1.jpg",
    "slides": [
     "feed/dez-cide-2.jpg",
@@ -307,7 +307,7 @@
     "feed/dez-cide-6.jpg",
     "feed/dez-cide-7.jpg"
    ],
-   "legenda": "Semana 1 · sexta, 18/12 · Carrossel (7 slides)\n\nLEGENDA\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nManda MARGEM no direct e a TSX calcula a margem de 5 peças suas, de graça."
+   "legenda": "Semana 1 · sexta, 18/12 · Carrossel (7 slides)\n\nLEGENDA\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nQuanto o novo imposto irá te custar? Comente MARGEM que um de nossos especialistas da TSX fará uma análise completa da sua operação, produtos, precificação e margem."
   }
  ],
  "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
