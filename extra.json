@@ -24,7 +24,7 @@
   },
   {
    "t": "Produção",
-   "d": "Semana de 14 a 18/12: 3 conteúdos aprovados, 2 reels ajustados como você pediu e o carrossel do imposto das big techs para aprovar. A próxima semana chega até sexta para aprovação.",
+   "d": "Semana 2 (22 a 27/12) para aprovar: 3 carrosséis da TSX e 4 reels do Gabriel, todos às 18h. Na véspera e no dia de Natal não tem post.",
    "status": "agora"
   },
   {
@@ -83,6 +83,46 @@
    "capa": "reels/g2/tsx-11-cliente-final-capa.jpg",
    "legenda": "O cliente final não quer mais ir ao shopping. Ele compra no TikTok\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovado"
+  },
+  {
+   "titulo": "Semana do Natal: pedido não pode atrasar",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-22",
+   "arquivo": "reels/g2/s2-natal.mp4",
+   "capa": "reels/g2/s2-natal-capa.jpg",
+   "legenda": "Semana do Natal: pedido não pode atrasar",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-23",
+   "arquivo": "reels/g2/s2-naocopie.mp4",
+   "capa": "reels/g2/s2-naocopie-capa.jpg",
+   "legenda": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-26",
+   "arquivo": "reels/g2/s2-100k.mp4",
+   "capa": "reels/g2/s2-100k-capa.jpg",
+   "legenda": "Ela fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-27",
+   "arquivo": "reels/g2/s2-prejuizo.mp4",
+   "capa": "reels/g2/s2-prejuizo-capa.jpg",
+   "legenda": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "status": "Aprovação"
   }
  ],
  "feed": [
@@ -159,6 +199,96 @@
    ],
    "legenda": "Semana 1 · sexta, 18/12\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nO imposto é pequeno. O risco é não conhecer a sua margem. Quem sabe quanto sobra por peça ajusta o preço antes de abril.\n\n#marketplace #imposto #confeccao #ecommerce",
    "status": "Aprovado"
+  },
+  {
+   "data": "2026-12-22",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Semana do Natal: pedido não pode atrasar",
+   "img": "reels/g2/s2-natal-capa.jpg",
+   "video": "reels/g2/s2-natal.mp4",
+   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nSemana do Natal: pedido não pode atrasar",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-22",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Ficha de produto: o que o cliente olha primeiro",
+   "img": "feed/s2-ficha-1.jpg",
+   "slides": [
+    "feed/s2-ficha-2.jpg",
+    "feed/s2-ficha-3.jpg",
+    "feed/s2-ficha-4.jpg",
+    "feed/s2-ficha-5.jpg",
+    "feed/s2-ficha-6.jpg",
+    "feed/s2-ficha-7.jpg"
+   ],
+   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nSeu anúncio tem visita mas não vende? O problema pode estar na ficha.\n\nO cliente não lê a ficha inteira. Ele bate o olho e procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-23",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "img": "reels/g2/s2-naocopie-capa.jpg",
+   "video": "reels/g2/s2-naocopie.mp4",
+   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\nPor que copiar o produto do concorrente não funciona no marketplace",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-23",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Foto e vídeo com IA sem gerar devolução",
+   "img": "feed/s2-ia-1.jpg",
+   "slides": [
+    "feed/s2-ia-2.jpg",
+    "feed/s2-ia-3.jpg",
+    "feed/s2-ia-4.jpg",
+    "feed/s2-ia-5.jpg",
+    "feed/s2-ia-6.jpg",
+    "feed/s2-ia-7.jpg"
+   ],
+   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\nTodo mundo já faz foto com IA. Por isso ela parou de diferenciar.\n\nO erro mais comum é deixar a IA mudar a peça: o caimento fica perfeito, a cor muda, a textura some. O cliente recebe outra roupa, devolve e deixa avaliação ruim.\n\nA IA ajuda no que está em volta da peça: fundo, cenário, padrão do marketplace e tamanho para cada canal. A peça precisa ser a real.\n\nA IA cria a foto. Quem vende é a peça real.\n\n#marketplace #confeccao #inteligenciaartificial #ecommerce",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-26",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "img": "reels/g2/s2-100k-capa.jpg",
+   "video": "reels/g2/s2-100k.mp4",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nEla fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-26",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Trocas de janeiro: sua loja está pronta?",
+   "img": "feed/s2-troca-1.jpg",
+   "slides": [
+    "feed/s2-troca-2.jpg",
+    "feed/s2-troca-3.jpg",
+    "feed/s2-troca-4.jpg",
+    "feed/s2-troca-5.jpg",
+    "feed/s2-troca-6.jpg"
+   ],
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nJaneiro é mês de troca. Sua loja está pronta?\n\nEm moda, a troca mais comum é de tamanho, e ela se resolve antes da venda, no anúncio, com medida em centímetro.\n\nQuando a troca chega, a forma de resolver pesa mais que a troca em si: resposta no mesmo dia protege a nota da loja. E a peça que volta sem uso ainda é estoque.\n\nToda troca começa no anúncio.\n\n#marketplace #confeccao #trocas #ecommerce",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-27",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "img": "reels/g2/s2-prejuizo-capa.jpg",
+   "video": "reels/g2/s2-prejuizo.mp4",
+   "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nVender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "status": "Aprovação"
   }
  ],
  "links": [],
@@ -308,6 +438,96 @@
     "feed/dez-cide-7.jpg"
    ],
    "legenda": "Semana 1 · sexta, 18/12 · Carrossel (7 slides)\n\nLEGENDA\n\nO novo imposto das big techs vai chegar na sua loja?\n\nO Congresso aprovou a Cide-Digital: 5% sobre o que as grandes plataformas ganham com anúncio, comissão e dados. Deve começar em abril de 2027.\n\nNo marketplace, o imposto é sobre a comissão, não sobre a venda. Numa venda de R$ 100 com comissão de R$ 15, são R$ 0,75.\n\nParece pouco. O risco é a plataforma repassar esse custo pra você em comissão e anúncio mais caros.\n\nO imposto é pequeno. O risco é não conhecer a sua margem. Quem sabe quanto sobra por peça ajusta o preço antes de abril.\n\n#marketplace #imposto #confeccao #ecommerce"
+  },
+  {
+   "data": "2026-12-22",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Semana do Natal: pedido não pode atrasar",
+   "status": "Aprovação",
+   "img": "reels/g2/s2-natal-capa.jpg",
+   "video": "reels/g2/s2-natal.mp4",
+   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nSemana do Natal: pedido não pode atrasar"
+  },
+  {
+   "data": "2026-12-22",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Ficha de produto: o que o cliente olha primeiro",
+   "status": "Aprovação",
+   "img": "feed/s2-ficha-1.jpg",
+   "slides": [
+    "feed/s2-ficha-2.jpg",
+    "feed/s2-ficha-3.jpg",
+    "feed/s2-ficha-4.jpg",
+    "feed/s2-ficha-5.jpg",
+    "feed/s2-ficha-6.jpg",
+    "feed/s2-ficha-7.jpg"
+   ],
+   "legenda": "Semana 2 · terça, 22/12 · 18h · Carrossel (7 slides)\n\nLEGENDA\n\nSeu anúncio tem visita mas não vende? O problema pode estar na ficha.\n\nO cliente não lê a ficha inteira. Ele bate o olho e procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto"
+  },
+  {
+   "data": "2026-12-23",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "status": "Aprovação",
+   "img": "reels/g2/s2-naocopie-capa.jpg",
+   "video": "reels/g2/s2-naocopie.mp4",
+   "legenda": "Semana 2 · quarta, 23/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPor que copiar o produto do concorrente não funciona no marketplace"
+  },
+  {
+   "data": "2026-12-23",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Foto e vídeo com IA sem gerar devolução",
+   "status": "Aprovação",
+   "img": "feed/s2-ia-1.jpg",
+   "slides": [
+    "feed/s2-ia-2.jpg",
+    "feed/s2-ia-3.jpg",
+    "feed/s2-ia-4.jpg",
+    "feed/s2-ia-5.jpg",
+    "feed/s2-ia-6.jpg",
+    "feed/s2-ia-7.jpg"
+   ],
+   "legenda": "Semana 2 · quarta, 23/12 · 18h · Carrossel (7 slides)\n\nLEGENDA\n\nTodo mundo já faz foto com IA. Por isso ela parou de diferenciar.\n\nO erro mais comum é deixar a IA mudar a peça: o caimento fica perfeito, a cor muda, a textura some. O cliente recebe outra roupa, devolve e deixa avaliação ruim.\n\nA IA ajuda no que está em volta da peça: fundo, cenário, padrão do marketplace e tamanho para cada canal. A peça precisa ser a real.\n\nA IA cria a foto. Quem vende é a peça real.\n\n#marketplace #confeccao #inteligenciaartificial #ecommerce"
+  },
+  {
+   "data": "2026-12-26",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "status": "Aprovação",
+   "img": "reels/g2/s2-100k-capa.jpg",
+   "video": "reels/g2/s2-100k.mp4",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nEla fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital"
+  },
+  {
+   "data": "2026-12-26",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Trocas de janeiro: sua loja está pronta?",
+   "status": "Aprovação",
+   "img": "feed/s2-troca-1.jpg",
+   "slides": [
+    "feed/s2-troca-2.jpg",
+    "feed/s2-troca-3.jpg",
+    "feed/s2-troca-4.jpg",
+    "feed/s2-troca-5.jpg",
+    "feed/s2-troca-6.jpg"
+   ],
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nJaneiro é mês de troca. Sua loja está pronta?\n\nEm moda, a troca mais comum é de tamanho, e ela se resolve antes da venda, no anúncio, com medida em centímetro.\n\nQuando a troca chega, a forma de resolver pesa mais que a troca em si: resposta no mesmo dia protege a nota da loja. E a peça que volta sem uso ainda é estoque.\n\nToda troca começa no anúncio.\n\n#marketplace #confeccao #trocas #ecommerce"
+  },
+  {
+   "data": "2026-12-27",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "status": "Aprovação",
+   "img": "reels/g2/s2-prejuizo-capa.jpg",
+   "video": "reels/g2/s2-prejuizo.mp4",
+   "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVender sem lucro no começo do marketplace não é prejuízo, é investimento"
   }
  ],
  "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
