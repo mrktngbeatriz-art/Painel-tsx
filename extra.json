@@ -95,6 +95,16 @@
    "status": "Aprovação"
   },
   {
+   "titulo": "Ficha de produto: o que o cliente olha primeiro",
+   "formato": "Reels",
+   "perfil": "Tizzefy",
+   "data": "2026-12-22",
+   "arquivo": "reels/g2/s2-tsx-ficha.mp4",
+   "capa": "reels/g2/s2-tsx-ficha-capa.jpg",
+   "legenda": "O cliente não lê a sua ficha. Ele bate o olho.\n\nE procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto",
+   "status": "Aprovação"
+  },
+  {
    "titulo": "Por que copiar o produto do concorrente não funciona no marketplace",
    "formato": "Reels",
    "perfil": "Gabriel",
@@ -213,19 +223,12 @@
   {
    "data": "2026-12-22",
    "perfil": "Tizzefy",
-   "tipo": "Carrossel",
+   "tipo": "Reels",
    "tema": "Ficha de produto: o que o cliente olha primeiro",
-   "img": "feed/s2-ficha-1.jpg",
-   "slides": [
-    "feed/s2-ficha-2.jpg",
-    "feed/s2-ficha-3.jpg",
-    "feed/s2-ficha-4.jpg",
-    "feed/s2-ficha-5.jpg",
-    "feed/s2-ficha-6.jpg",
-    "feed/s2-ficha-7.jpg"
-   ],
-   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nSeu anúncio tem visita mas não vende? O problema pode estar na ficha.\n\nO cliente não lê a ficha inteira. Ele bate o olho e procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto",
-   "status": "Aprovação"
+   "img": "reels/g2/s2-tsx-ficha-capa.jpg",
+   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nO cliente não lê a sua ficha. Ele bate o olho.\n\nE procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto",
+   "status": "Aprovação",
+   "video": "reels/g2/s2-tsx-ficha.mp4"
   },
   {
    "data": "2026-12-23",
@@ -452,19 +455,12 @@
   {
    "data": "2026-12-22",
    "perfil": "Tizzefy",
-   "formato": "Carrossel",
+   "formato": "Reels",
    "tema": "Ficha de produto: o que o cliente olha primeiro",
    "status": "Aprovação",
-   "img": "feed/s2-ficha-1.jpg",
-   "slides": [
-    "feed/s2-ficha-2.jpg",
-    "feed/s2-ficha-3.jpg",
-    "feed/s2-ficha-4.jpg",
-    "feed/s2-ficha-5.jpg",
-    "feed/s2-ficha-6.jpg",
-    "feed/s2-ficha-7.jpg"
-   ],
-   "legenda": "Semana 2 · terça, 22/12 · 18h · Carrossel (7 slides)\n\nLEGENDA\n\nSeu anúncio tem visita mas não vende? O problema pode estar na ficha.\n\nO cliente não lê a ficha inteira. Ele bate o olho e procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto"
+   "img": "reels/g2/s2-tsx-ficha-capa.jpg",
+   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels animado @topsellerdigital\n\nLEGENDA\n\nO cliente não lê a sua ficha. Ele bate o olho.\n\nE procura quatro coisas: o que a peça é, a medida em centímetro, o tecido e como ela veste na modelo.\n\nQuando essas respostas estão na ficha, a dúvida não vai pro chat. E dúvida que não vira pergunta vira venda.\n\nFicha boa não convence. Ela tira a dúvida.\n\n#marketplace #confeccao #shopee #fichadeproduto",
+   "video": "reels/g2/s2-tsx-ficha.mp4"
   },
   {
    "data": "2026-12-23",
