@@ -85,13 +85,13 @@
    "status": "Aprovado"
   },
   {
-   "titulo": "Seu pedido do marketplace atrasou essa semana?",
+   "titulo": "POV: é 22 de dezembro e o pedido ainda não saiu",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-22",
    "arquivo": "reels/g2/s2-natal.mp4",
    "capa": "reels/g2/s2-natal-capa.jpg",
-   "legenda": "Seu pedido do marketplace atrasou essa semana?",
+   "legenda": "POV: é 22 de dezembro e o pedido ainda não saiu",
    "status": "Aprovação"
   },
   {
@@ -105,33 +105,33 @@
    "status": "Aprovação"
   },
   {
-   "titulo": "Você olha o que o concorrente vende e faz igual?",
+   "titulo": "\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-23",
    "arquivo": "reels/g2/s2-naocopie.mp4",
    "capa": "reels/g2/s2-naocopie-capa.jpg",
-   "legenda": "Você olha o que o concorrente vende e faz igual?",
+   "legenda": "\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava.",
    "status": "Aprovação"
   },
   {
-   "titulo": "Você fabrica roupa e ainda depende só do atacado do Brás?",
+   "titulo": "Essa placa não chega pra quem só revende.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-26",
    "arquivo": "reels/g2/s2-100k.mp4",
    "capa": "reels/g2/s2-100k-capa.jpg",
-   "legenda": "Você fabrica roupa e ainda depende só do atacado do Brás?\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Essa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
-   "titulo": "Você tem medo de vender sem lucro no começo do marketplace?",
+   "titulo": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-27",
    "arquivo": "reels/g2/s2-prejuizo.mp4",
    "capa": "reels/g2/s2-prejuizo-capa.jpg",
-   "legenda": "Você tem medo de vender sem lucro no começo do marketplace?",
+   "legenda": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "status": "Aprovação"
   }
  ],
@@ -214,10 +214,10 @@
    "data": "2026-12-22",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Seu pedido do marketplace atrasou essa semana?",
+   "tema": "POV: é 22 de dezembro e o pedido ainda não saiu",
    "img": "reels/g2/s2-natal-capa.jpg",
    "video": "reels/g2/s2-natal.mp4",
-   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nSeu pedido do marketplace atrasou essa semana?",
+   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nPOV: é 22 de dezembro e o pedido ainda não saiu",
    "status": "Aprovação"
   },
   {
@@ -234,10 +234,10 @@
    "data": "2026-12-23",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Você olha o que o concorrente vende e faz igual?",
+   "tema": "\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava.",
    "img": "reels/g2/s2-naocopie-capa.jpg",
    "video": "reels/g2/s2-naocopie.mp4",
-   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\nVocê olha o que o concorrente vende e faz igual?",
+   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\n\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava.",
    "status": "Aprovação"
   },
   {
@@ -261,10 +261,10 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Você fabrica roupa e ainda depende só do atacado do Brás?",
+   "tema": "Essa placa não chega pra quem só revende.",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nVocê fabrica roupa e ainda depende só do atacado do Brás?\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nEssa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
@@ -287,10 +287,10 @@
    "data": "2026-12-27",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Você tem medo de vender sem lucro no começo do marketplace?",
+   "tema": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
-   "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nVocê tem medo de vender sem lucro no começo do marketplace?",
+   "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "status": "Aprovação"
   }
  ],
@@ -446,11 +446,11 @@
    "data": "2026-12-22",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Seu pedido do marketplace atrasou essa semana?",
+   "tema": "POV: é 22 de dezembro e o pedido ainda não saiu",
    "status": "Aprovação",
    "img": "reels/g2/s2-natal-capa.jpg",
    "video": "reels/g2/s2-natal.mp4",
-   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nSeu pedido do marketplace atrasou essa semana?"
+   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPOV: é 22 de dezembro e o pedido ainda não saiu"
   },
   {
    "data": "2026-12-22",
@@ -466,11 +466,11 @@
    "data": "2026-12-23",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Você olha o que o concorrente vende e faz igual?",
+   "tema": "\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava.",
    "status": "Aprovação",
    "img": "reels/g2/s2-naocopie-capa.jpg",
    "video": "reels/g2/s2-naocopie.mp4",
-   "legenda": "Semana 2 · quarta, 23/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVocê olha o que o concorrente vende e faz igual?"
+   "legenda": "Semana 2 · quarta, 23/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\n\"Vou copiar o que tá vendendo.\" É aqui que a confecção trava."
   },
   {
    "data": "2026-12-23",
@@ -493,11 +493,11 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Você fabrica roupa e ainda depende só do atacado do Brás?",
+   "tema": "Essa placa não chega pra quem só revende.",
    "status": "Aprovação",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVocê fabrica roupa e ainda depende só do atacado do Brás?\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nEssa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital"
   },
   {
    "data": "2026-12-26",
@@ -519,11 +519,11 @@
    "data": "2026-12-27",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Você tem medo de vender sem lucro no começo do marketplace?",
+   "tema": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "status": "Aprovação",
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
-   "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVocê tem medo de vender sem lucro no começo do marketplace?"
+   "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?"
   }
  ],
  "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
