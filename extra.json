@@ -85,13 +85,13 @@
    "status": "Aprovado"
   },
   {
-   "titulo": "Semana do Natal: pedido não pode atrasar",
+   "titulo": "Pedido atrasado no Natal vira avaliação de 1 estrela",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-22",
    "arquivo": "reels/g2/s2-natal.mp4",
    "capa": "reels/g2/s2-natal-capa.jpg",
-   "legenda": "Semana do Natal: pedido não pode atrasar",
+   "legenda": "Pedido atrasado no Natal vira avaliação de 1 estrela",
    "status": "Aprovação"
   },
   {
@@ -105,33 +105,33 @@
    "status": "Aprovação"
   },
   {
-   "titulo": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "titulo": "Copiar o produto do concorrente é o jeito mais rápido de travar no marketplace",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-23",
    "arquivo": "reels/g2/s2-naocopie.mp4",
    "capa": "reels/g2/s2-naocopie-capa.jpg",
-   "legenda": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "legenda": "Copiar o produto do concorrente é o jeito mais rápido de travar no marketplace",
    "status": "Aprovação"
   },
   {
-   "titulo": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "titulo": "Ela fabrica e já passou de 100 mil no TikTok Shop",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-26",
    "arquivo": "reels/g2/s2-100k.mp4",
    "capa": "reels/g2/s2-100k-capa.jpg",
-   "legenda": "Ela fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Ela fabrica e já passou de 100 mil no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
-   "titulo": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "titulo": "Perder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-27",
    "arquivo": "reels/g2/s2-prejuizo.mp4",
    "capa": "reels/g2/s2-prejuizo-capa.jpg",
-   "legenda": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "legenda": "Perder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás",
    "status": "Aprovação"
   }
  ],
@@ -214,10 +214,10 @@
    "data": "2026-12-22",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Semana do Natal: pedido não pode atrasar",
+   "tema": "Pedido atrasado no Natal vira avaliação de 1 estrela",
    "img": "reels/g2/s2-natal-capa.jpg",
    "video": "reels/g2/s2-natal.mp4",
-   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nSemana do Natal: pedido não pode atrasar",
+   "legenda": "Semana 2 · terça, 22/12 · 18h\n\nPedido atrasado no Natal vira avaliação de 1 estrela",
    "status": "Aprovação"
   },
   {
@@ -234,10 +234,10 @@
    "data": "2026-12-23",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "tema": "Copiar o produto do concorrente é o jeito mais rápido de travar no marketplace",
    "img": "reels/g2/s2-naocopie-capa.jpg",
    "video": "reels/g2/s2-naocopie.mp4",
-   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\nPor que copiar o produto do concorrente não funciona no marketplace",
+   "legenda": "Semana 2 · quarta, 23/12 · 18h\n\nCopiar o produto do concorrente é o jeito mais rápido de travar no marketplace",
    "status": "Aprovação"
   },
   {
@@ -261,10 +261,10 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "tema": "Ela fabrica e já passou de 100 mil no TikTok Shop",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nEla fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nEla fabrica e já passou de 100 mil no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
@@ -287,10 +287,10 @@
    "data": "2026-12-27",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "tema": "Perder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás",
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
-   "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nVender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nPerder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás",
    "status": "Aprovação"
   }
  ],
@@ -446,11 +446,11 @@
    "data": "2026-12-22",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Semana do Natal: pedido não pode atrasar",
+   "tema": "Pedido atrasado no Natal vira avaliação de 1 estrela",
    "status": "Aprovação",
    "img": "reels/g2/s2-natal-capa.jpg",
    "video": "reels/g2/s2-natal.mp4",
-   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nSemana do Natal: pedido não pode atrasar"
+   "legenda": "Semana 2 · terça, 22/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPedido atrasado no Natal vira avaliação de 1 estrela"
   },
   {
    "data": "2026-12-22",
@@ -466,11 +466,11 @@
    "data": "2026-12-23",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Por que copiar o produto do concorrente não funciona no marketplace",
+   "tema": "Copiar o produto do concorrente é o jeito mais rápido de travar no marketplace",
    "status": "Aprovação",
    "img": "reels/g2/s2-naocopie-capa.jpg",
    "video": "reels/g2/s2-naocopie.mp4",
-   "legenda": "Semana 2 · quarta, 23/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPor que copiar o produto do concorrente não funciona no marketplace"
+   "legenda": "Semana 2 · quarta, 23/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nCopiar o produto do concorrente é o jeito mais rápido de travar no marketplace"
   },
   {
    "data": "2026-12-23",
@@ -493,11 +493,11 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Ela fabrica moda e fatura +100k no TikTok Shop",
+   "tema": "Ela fabrica e já passou de 100 mil no TikTok Shop",
    "status": "Aprovação",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nEla fabrica moda e fatura +100k no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nEla fabrica e já passou de 100 mil no TikTok Shop\n\nSugestão: publicar em collab com a @topsellerdigital"
   },
   {
    "data": "2026-12-26",
@@ -519,11 +519,11 @@
    "data": "2026-12-27",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Vender sem lucro no começo do marketplace não é prejuízo, é investimento",
+   "tema": "Perder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás",
    "status": "Aprovação",
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
-   "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVender sem lucro no começo do marketplace não é prejuízo, é investimento"
+   "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPerder 2 mil no começo do marketplace sai mais barato que abrir um ponto no Brás"
   }
  ],
  "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
