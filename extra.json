@@ -24,7 +24,7 @@
   },
   {
    "t": "Produção",
-   "d": "Semana 2 (22 a 27/12) para aprovar: 3 carrosséis da TSX e 4 reels do Gabriel, todos às 18h. Na véspera e no dia de Natal não tem post.",
+   "d": "Para aprovar: semana 2 (22 a 27/12) e semana 3 (28/12 a 02/01). Todos às 18h. Sem post em 24, 25, 31/12 e 1º/01.",
    "status": "agora"
   },
   {
@@ -115,13 +115,13 @@
    "status": "Aprovação"
   },
   {
-   "titulo": "Essa placa não chega pra quem só revende.",
+   "titulo": "O problema de bater 100 mil no marketplace? Falta estoque.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-26",
    "arquivo": "reels/g2/s2-100k.mp4",
    "capa": "reels/g2/s2-100k-capa.jpg",
-   "legenda": "Essa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "O problema de bater 100 mil no marketplace? Falta estoque.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
@@ -132,6 +132,46 @@
    "arquivo": "reels/g2/s2-prejuizo.mp4",
    "capa": "reels/g2/s2-prejuizo-capa.jpg",
    "legenda": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "4 coisas pra arrumar na confecção antes de 2027",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-28",
+   "arquivo": "reels/g2/s3-arrumar.mp4",
+   "capa": "reels/g2/s3-arrumar-capa.jpg",
+   "legenda": "4 coisas pra arrumar na confecção antes de 2027",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Ninguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo.",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-29",
+   "arquivo": "reels/g2/s3-milionario.mp4",
+   "capa": "reels/g2/s3-milionario-capa.jpg",
+   "legenda": "Ninguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo.",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Antes: só quem passava no Brás. Hoje: pedido de vários estados.",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-30",
+   "arquivo": "reels/g2/s3-estados.mp4",
+   "capa": "reels/g2/s3-estados-capa.jpg",
+   "legenda": "Antes: só quem passava no Brás. Hoje: pedido de vários estados.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Sua confecção tá pronta pro marketplace em 2027?",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2027-01-02",
+   "arquivo": "reels/g2/s3-sinais.mp4",
+   "capa": "reels/g2/s3-sinais-capa.jpg",
+   "legenda": "Sua confecção tá pronta pro marketplace em 2027?",
    "status": "Aprovação"
   }
  ],
@@ -261,10 +301,10 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Essa placa não chega pra quem só revende.",
+   "tema": "O problema de bater 100 mil no marketplace? Falta estoque.",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nEssa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nO problema de bater 100 mil no marketplace? Falta estoque.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
@@ -291,6 +331,94 @@
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
    "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "4 coisas pra arrumar na confecção antes de 2027",
+   "img": "reels/g2/s3-arrumar-capa.jpg",
+   "video": "reels/g2/s3-arrumar.mp4",
+   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\n4 coisas pra arrumar na confecção antes de 2027",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Calendário de vendas 2027",
+   "img": "feed/s3-cal-1.jpg",
+   "slides": [
+    "feed/s3-cal-2.jpg",
+    "feed/s3-cal-3.jpg",
+    "feed/s3-cal-4.jpg",
+    "feed/s3-cal-5.jpg",
+    "feed/s3-cal-6.jpg"
+   ],
+   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\nAs datas que vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nEm moda, a peça precisa estar no ar 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm moda, quem vende na data produziu antes dela.\n\n#marketplace #confeccao #calendario2027 #ecommerce",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-29",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Ninguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo.",
+   "img": "reels/g2/s3-milionario-capa.jpg",
+   "video": "reels/g2/s3-milionario.mp4",
+   "legenda": "Semana 3 · terça, 29/12 · 18h\n\nNinguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo.",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-30",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Antes: só quem passava no Brás. Hoje: pedido de vários estados.",
+   "img": "reels/g2/s3-estados-capa.jpg",
+   "video": "reels/g2/s3-estados.mp4",
+   "legenda": "Semana 3 · quarta, 30/12 · 18h\n\nAntes: só quem passava no Brás. Hoje: pedido de vários estados.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-30",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "Sobrou estoque do Natal? Não queime no preço",
+   "img": "feed/s3-estoque-1.jpg",
+   "slides": [
+    "feed/s3-estoque-2.jpg",
+    "feed/s3-estoque-3.jpg",
+    "feed/s3-estoque-4.jpg",
+    "feed/s3-estoque-5.jpg",
+    "feed/s3-estoque-6.jpg"
+   ],
+   "legenda": "Semana 3 · quarta, 30/12 · 18h\n\nSobrou estoque do Natal? Antes de liquidar, faça uma conta.\n\nPeça parada prende o caixa da próxima coleção. Mas baixar o preço não é a única saída: dá pra montar kit com uma peça que gira, trocar foto e título ou levar pra outro canal.\n\nE se for baixar, saiba o preço mínimo: custo, taxa do canal e imposto. Abaixo dele, cada venda tira dinheiro do caixa.\n\nLiquidação sem conta é prejuízo com desconto.\n\n#marketplace #confeccao #estoque #ecommerce",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2027-01-02",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Sua confecção tá pronta pro marketplace em 2027?",
+   "img": "reels/g2/s3-sinais-capa.jpg",
+   "video": "reels/g2/s3-sinais.mp4",
+   "legenda": "Semana 3 · sábado, 02/01 · 18h\n\nSua confecção tá pronta pro marketplace em 2027?",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2027-01-02",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "A CBS começou: o que muda pra quem vende",
+   "img": "feed/s3-cbs-1.jpg",
+   "slides": [
+    "feed/s3-cbs-2.jpg",
+    "feed/s3-cbs-3.jpg",
+    "feed/s3-cbs-4.jpg",
+    "feed/s3-cbs-5.jpg",
+    "feed/s3-cbs-6.jpg"
+   ],
+   "legenda": "Semana 3 · sábado, 02/01 · 18h\n\nDesde 1º de janeiro, PIS e Cofins acabaram. No lugar, entrou a CBS.\n\nA alíquota de referência foi fixada pelo Senado em 10,5%. Com o teste do IBS de 0,1%, a alíquota-padrão em 2027 fica em 10,4%.\n\nNa prática, muda a nota fiscal, muda a conta do preço e muda o caixa. Arrasta pro lado e veja o que conferir com o seu contador.\n\nImposto novo pede conta nova.\n\n#reformatributaria #cbs #confeccao #marketplace",
    "status": "Aprovação"
   }
  ],
@@ -493,11 +621,11 @@
    "data": "2026-12-26",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Essa placa não chega pra quem só revende.",
+   "tema": "O problema de bater 100 mil no marketplace? Falta estoque.",
    "status": "Aprovação",
    "img": "reels/g2/s2-100k-capa.jpg",
    "video": "reels/g2/s2-100k.mp4",
-   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nEssa placa não chega pra quem só revende.\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nO problema de bater 100 mil no marketplace? Falta estoque.\n\nSugestão: publicar em collab com a @topsellerdigital"
   },
   {
    "data": "2026-12-26",
@@ -524,6 +652,94 @@
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
    "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "4 coisas pra arrumar na confecção antes de 2027",
+   "status": "Aprovação",
+   "img": "reels/g2/s3-arrumar-capa.jpg",
+   "video": "reels/g2/s3-arrumar.mp4",
+   "legenda": "Semana 3 · segunda, 28/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\n4 coisas pra arrumar na confecção antes de 2027"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Calendário de vendas 2027",
+   "status": "Aprovação",
+   "img": "feed/s3-cal-1.jpg",
+   "slides": [
+    "feed/s3-cal-2.jpg",
+    "feed/s3-cal-3.jpg",
+    "feed/s3-cal-4.jpg",
+    "feed/s3-cal-5.jpg",
+    "feed/s3-cal-6.jpg"
+   ],
+   "legenda": "Semana 3 · segunda, 28/12 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nAs datas que vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nEm moda, a peça precisa estar no ar 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm moda, quem vende na data produziu antes dela.\n\n#marketplace #confeccao #calendario2027 #ecommerce"
+  },
+  {
+   "data": "2026-12-29",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Ninguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo.",
+   "status": "Aprovação",
+   "img": "reels/g2/s3-milionario-capa.jpg",
+   "video": "reels/g2/s3-milionario.mp4",
+   "legenda": "Semana 3 · terça, 29/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nNinguém fica milionário da noite pro dia no marketplace. Mas dá pra começar certo."
+  },
+  {
+   "data": "2026-12-30",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Antes: só quem passava no Brás. Hoje: pedido de vários estados.",
+   "status": "Aprovação",
+   "img": "reels/g2/s3-estados-capa.jpg",
+   "video": "reels/g2/s3-estados.mp4",
+   "legenda": "Semana 3 · quarta, 30/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nAntes: só quem passava no Brás. Hoje: pedido de vários estados.\n\nSugestão: publicar em collab com a @topsellerdigital"
+  },
+  {
+   "data": "2026-12-30",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "Sobrou estoque do Natal? Não queime no preço",
+   "status": "Aprovação",
+   "img": "feed/s3-estoque-1.jpg",
+   "slides": [
+    "feed/s3-estoque-2.jpg",
+    "feed/s3-estoque-3.jpg",
+    "feed/s3-estoque-4.jpg",
+    "feed/s3-estoque-5.jpg",
+    "feed/s3-estoque-6.jpg"
+   ],
+   "legenda": "Semana 3 · quarta, 30/12 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nSobrou estoque do Natal? Antes de liquidar, faça uma conta.\n\nPeça parada prende o caixa da próxima coleção. Mas baixar o preço não é a única saída: dá pra montar kit com uma peça que gira, trocar foto e título ou levar pra outro canal.\n\nE se for baixar, saiba o preço mínimo: custo, taxa do canal e imposto. Abaixo dele, cada venda tira dinheiro do caixa.\n\nLiquidação sem conta é prejuízo com desconto.\n\n#marketplace #confeccao #estoque #ecommerce"
+  },
+  {
+   "data": "2027-01-02",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Sua confecção tá pronta pro marketplace em 2027?",
+   "status": "Aprovação",
+   "img": "reels/g2/s3-sinais-capa.jpg",
+   "video": "reels/g2/s3-sinais.mp4",
+   "legenda": "Semana 3 · sábado, 02/01 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nSua confecção tá pronta pro marketplace em 2027?"
+  },
+  {
+   "data": "2027-01-02",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "A CBS começou: o que muda pra quem vende",
+   "status": "Aprovação",
+   "img": "feed/s3-cbs-1.jpg",
+   "slides": [
+    "feed/s3-cbs-2.jpg",
+    "feed/s3-cbs-3.jpg",
+    "feed/s3-cbs-4.jpg",
+    "feed/s3-cbs-5.jpg",
+    "feed/s3-cbs-6.jpg"
+   ],
+   "legenda": "Semana 3 · sábado, 02/01 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nDesde 1º de janeiro, PIS e Cofins acabaram. No lugar, entrou a CBS.\n\nA alíquota de referência foi fixada pelo Senado em 10,5%. Com o teste do IBS de 0,1%, a alíquota-padrão em 2027 fica em 10,4%.\n\nNa prática, muda a nota fiscal, muda a conta do preço e muda o caixa. Arrasta pro lado e veja o que conferir com o seu contador.\n\nImposto novo pede conta nova.\n\n#reformatributaria #cbs #confeccao #marketplace"
   }
  ],
  "contratoValida": "https://valida.ae/958c14aed529b22e4aa90357fce61e190941e3e364f4924ce",
