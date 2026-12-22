@@ -115,6 +115,16 @@
    "status": "Aprovação"
   },
   {
+   "titulo": "Focar na fabricação e deixar a venda com quem entende de marketplace.",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-26",
+   "arquivo": "reels/g2/s2-fabricacao.mp4",
+   "capa": "reels/g2/s2-fabricacao-capa.jpg",
+   "legenda": "Focar na fabricação e deixar a venda com quem entende de marketplace.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
    "titulo": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
    "formato": "Reels",
    "perfil": "Gabriel",
@@ -122,6 +132,16 @@
    "arquivo": "reels/g2/s2-prejuizo.mp4",
    "capa": "reels/g2/s2-prejuizo-capa.jpg",
    "legenda": "Prejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
+   "status": "Aprovação"
+  },
+  {
+   "titulo": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "formato": "Reels",
+   "perfil": "Gabriel",
+   "data": "2026-12-28",
+   "arquivo": "reels/g2/s3-body.mp4",
+   "capa": "reels/g2/s3-body-capa.jpg",
+   "legenda": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
    "status": "Aprovação"
   },
   {
@@ -279,6 +299,16 @@
   },
   {
    "data": "2026-12-26",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Focar na fabricação e deixar a venda com quem entende de marketplace.",
+   "img": "reels/g2/s2-fabricacao-capa.jpg",
+   "video": "reels/g2/s2-fabricacao.mp4",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h\n\nFocar na fabricação e deixar a venda com quem entende de marketplace.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-26",
    "perfil": "Tizzefy",
    "tipo": "Carrossel",
    "tema": "Trocas de janeiro: sua loja está pronta?",
@@ -301,6 +331,16 @@
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
    "legenda": "Semana 2 · domingo, 27/12 · 18h\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?",
+   "status": "Aprovação"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Gabriel",
+   "tipo": "Reels",
+   "tema": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "img": "reels/g2/s3-body-capa.jpg",
+   "video": "reels/g2/s3-body.mp4",
+   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\nBody de R$ 8 vende muito. E o cliente nunca mais volta.",
    "status": "Aprovação"
   },
   {
@@ -579,6 +619,16 @@
   },
   {
    "data": "2026-12-26",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Focar na fabricação e deixar a venda com quem entende de marketplace.",
+   "status": "Aprovação",
+   "img": "reels/g2/s2-fabricacao-capa.jpg",
+   "video": "reels/g2/s2-fabricacao.mp4",
+   "legenda": "Semana 2 · sábado, 26/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nFocar na fabricação e deixar a venda com quem entende de marketplace.\n\nSugestão: publicar em collab com a @topsellerdigital"
+  },
+  {
+   "data": "2026-12-26",
    "perfil": "Tizzefy",
    "formato": "Carrossel",
    "tema": "Trocas de janeiro: sua loja está pronta?",
@@ -602,6 +652,16 @@
    "img": "reels/g2/s2-prejuizo-capa.jpg",
    "video": "reels/g2/s2-prejuizo.mp4",
    "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?"
+  },
+  {
+   "data": "2026-12-28",
+   "perfil": "Gabriel",
+   "formato": "Reels",
+   "tema": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "status": "Aprovação",
+   "img": "reels/g2/s3-body-capa.jpg",
+   "video": "reels/g2/s3-body.mp4",
+   "legenda": "Semana 3 · segunda, 28/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nBody de R$ 8 vende muito. E o cliente nunca mais volta."
   },
   {
    "data": "2026-12-28",
