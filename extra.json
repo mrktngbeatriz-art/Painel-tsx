@@ -135,43 +135,43 @@
    "status": "Aprovação"
   },
   {
-   "titulo": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "titulo": "Body de R$ 7,00 vende só uma vez.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-28",
    "arquivo": "reels/g2/s3-body.mp4",
    "capa": "reels/g2/s3-body-capa.jpg",
-   "legenda": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "legenda": "Fabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para a primeira compra, mas é a qualidade que faz o cliente voltar.",
    "status": "Aprovação"
   },
   {
-   "titulo": "Domingo, deitado na cama, e a confecção vendendo.",
+   "titulo": "Venda física x venda online: a confecção precisa escolher?",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-29",
-   "arquivo": "reels/g2/s3-domingo.mp4",
-   "capa": "reels/g2/s3-domingo-capa.jpg",
-   "legenda": "Domingo, deitado na cama, e a confecção vendendo.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "arquivo": "reels/g2/s3-fisica.mp4",
+   "capa": "reels/g2/s3-fisica-capa.jpg",
+   "legenda": "Venda física x venda online: a confecção precisa escolher?\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
-   "titulo": "\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"",
+   "titulo": "Antes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2026-12-30",
    "arquivo": "reels/g2/s3-estados.mp4",
    "capa": "reels/g2/s3-estados-capa.jpg",
-   "legenda": "\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Antes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
-   "titulo": "No meio da live, a conta limitou. O que ele fez em meia hora:",
+   "titulo": "De R$ 1.200 para R$ 65 mil em 3 meses na Shein.",
    "formato": "Reels",
    "perfil": "Gabriel",
    "data": "2027-01-02",
-   "arquivo": "reels/g2/s3-live.mp4",
-   "capa": "reels/g2/s3-live-capa.jpg",
-   "legenda": "No meio da live, a conta limitou. O que ele fez em meia hora:\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "arquivo": "reels/g2/s3-65mil.mp4",
+   "capa": "reels/g2/s3-65mil-capa.jpg",
+   "legenda": "De R$ 1.200 para R$ 65 mil em 3 meses na Shein.",
    "status": "Aprovação"
   }
  ],
@@ -337,17 +337,17 @@
    "data": "2026-12-28",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "tema": "Body de R$ 7,00 vende só uma vez.",
    "img": "reels/g2/s3-body-capa.jpg",
    "video": "reels/g2/s3-body.mp4",
-   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\nBody de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\nFabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para a primeira compra, mas é a qualidade que faz o cliente voltar.",
    "status": "Aprovação"
   },
   {
    "data": "2026-12-28",
    "perfil": "Tizzefy",
    "tipo": "Carrossel",
-   "tema": "Calendário de vendas 2027",
+   "tema": "As datas que mais vão vender moda em 2027",
    "img": "feed/s3-cal-1.jpg",
    "slides": [
     "feed/s3-cal-2.jpg",
@@ -363,27 +363,27 @@
    "data": "2026-12-29",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "Domingo, deitado na cama, e a confecção vendendo.",
-   "img": "reels/g2/s3-domingo-capa.jpg",
-   "video": "reels/g2/s3-domingo.mp4",
-   "legenda": "Semana 3 · terça, 29/12 · 18h\n\nDomingo, deitado na cama, e a confecção vendendo.\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "tema": "Venda física x venda online: a confecção precisa escolher?",
+   "img": "reels/g2/s3-fisica-capa.jpg",
+   "video": "reels/g2/s3-fisica.mp4",
+   "legenda": "Semana 3 · terça, 29/12 · 18h\n\nVenda física x venda online: a confecção precisa escolher?\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
    "data": "2026-12-30",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"",
+   "tema": "Antes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.",
    "img": "reels/g2/s3-estados-capa.jpg",
    "video": "reels/g2/s3-estados.mp4",
-   "legenda": "Semana 3 · quarta, 30/12 · 18h\n\n\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "legenda": "Semana 3 · quarta, 30/12 · 18h\n\nAntes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.\n\nSugestão: publicar em collab com a @topsellerdigital",
    "status": "Aprovação"
   },
   {
    "data": "2026-12-30",
    "perfil": "Tizzefy",
    "tipo": "Carrossel",
-   "tema": "Sobrou estoque do Natal? Não queime no preço",
+   "tema": "Sobrou estoque de dezembro? Não queime seu preço",
    "img": "feed/s3-estoque-1.jpg",
    "slides": [
     "feed/s3-estoque-2.jpg",
@@ -399,10 +399,10 @@
    "data": "2027-01-02",
    "perfil": "Gabriel",
    "tipo": "Reels",
-   "tema": "No meio da live, a conta limitou. O que ele fez em meia hora:",
-   "img": "reels/g2/s3-live-capa.jpg",
-   "video": "reels/g2/s3-live.mp4",
-   "legenda": "Semana 3 · sábado, 02/01 · 18h\n\nNo meio da live, a conta limitou. O que ele fez em meia hora:\n\nSugestão: publicar em collab com a @topsellerdigital",
+   "tema": "De R$ 1.200 para R$ 65 mil em 3 meses na Shein.",
+   "img": "reels/g2/s3-65mil-capa.jpg",
+   "video": "reels/g2/s3-65mil.mp4",
+   "legenda": "Semana 3 · sábado, 02/01 · 18h\n\nDe R$ 1.200 para R$ 65 mil em 3 meses na Shein.",
    "status": "Aprovação"
   },
   {
@@ -657,17 +657,17 @@
    "data": "2026-12-28",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Body de R$ 8 vende muito. E o cliente nunca mais volta.",
+   "tema": "Body de R$ 7,00 vende só uma vez.",
    "status": "Aprovação",
    "img": "reels/g2/s3-body-capa.jpg",
    "video": "reels/g2/s3-body.mp4",
-   "legenda": "Semana 3 · segunda, 28/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nBody de R$ 8 vende muito. E o cliente nunca mais volta."
+   "legenda": "Semana 3 · segunda, 28/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nFabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para a primeira compra, mas é a qualidade que faz o cliente voltar."
   },
   {
    "data": "2026-12-28",
    "perfil": "Tizzefy",
    "formato": "Carrossel",
-   "tema": "Calendário de vendas 2027",
+   "tema": "As datas que mais vão vender moda em 2027",
    "status": "Aprovação",
    "img": "feed/s3-cal-1.jpg",
    "slides": [
@@ -683,27 +683,27 @@
    "data": "2026-12-29",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "Domingo, deitado na cama, e a confecção vendendo.",
+   "tema": "Venda física x venda online: a confecção precisa escolher?",
    "status": "Aprovação",
-   "img": "reels/g2/s3-domingo-capa.jpg",
-   "video": "reels/g2/s3-domingo.mp4",
-   "legenda": "Semana 3 · terça, 29/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nDomingo, deitado na cama, e a confecção vendendo.\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "img": "reels/g2/s3-fisica-capa.jpg",
+   "video": "reels/g2/s3-fisica.mp4",
+   "legenda": "Semana 3 · terça, 29/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nVenda física x venda online: a confecção precisa escolher?\n\nSugestão: publicar em collab com a @topsellerdigital"
   },
   {
    "data": "2026-12-30",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"",
+   "tema": "Antes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.",
    "status": "Aprovação",
    "img": "reels/g2/s3-estados-capa.jpg",
    "video": "reels/g2/s3-estados.mp4",
-   "legenda": "Semana 3 · quarta, 30/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\n\"Antes era só no Brás. Hoje a gente vende pra muito longe.\"\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "legenda": "Semana 3 · quarta, 30/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nAntes a venda era só para o cliente de porta do Brás. Hoje vendemos muito mais, e para todo o Brasil.\n\nSugestão: publicar em collab com a @topsellerdigital"
   },
   {
    "data": "2026-12-30",
    "perfil": "Tizzefy",
    "formato": "Carrossel",
-   "tema": "Sobrou estoque do Natal? Não queime no preço",
+   "tema": "Sobrou estoque de dezembro? Não queime seu preço",
    "status": "Aprovação",
    "img": "feed/s3-estoque-1.jpg",
    "slides": [
@@ -719,11 +719,11 @@
    "data": "2027-01-02",
    "perfil": "Gabriel",
    "formato": "Reels",
-   "tema": "No meio da live, a conta limitou. O que ele fez em meia hora:",
+   "tema": "De R$ 1.200 para R$ 65 mil em 3 meses na Shein.",
    "status": "Aprovação",
-   "img": "reels/g2/s3-live-capa.jpg",
-   "video": "reels/g2/s3-live.mp4",
-   "legenda": "Semana 3 · sábado, 02/01 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nNo meio da live, a conta limitou. O que ele fez em meia hora:\n\nSugestão: publicar em collab com a @topsellerdigital"
+   "img": "reels/g2/s3-65mil-capa.jpg",
+   "video": "reels/g2/s3-65mil.mp4",
+   "legenda": "Semana 3 · sábado, 02/01 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nDe R$ 1.200 para R$ 65 mil em 3 meses na Shein."
   },
   {
    "data": "2027-01-02",
