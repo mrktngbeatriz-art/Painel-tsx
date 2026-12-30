@@ -1,0 +1,130 @@
+[
+ {
+  "id": "g0",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o reels de 02/01 (Gabriel)",
+  "ref": "2027-01-02_Gabriel_Reels",
+  "texto": "Não gostei do conteúdo, podemos colocar outro no lugar dele?",
+  "criado": "2026-12-29T14:11:53.508Z",
+  "perfil": "Gabriel",
+  "feito": "Trocado pelo case de R$ 1.200 para R$ 65 mil em 3 meses na Shein."
+ },
+ {
+  "id": "g1",
+  "seed": true,
+  "tipo": "Aprovação",
+  "post": "o post de 02/01 (TSX)",
+  "ref": "2027-01-02_Tizzefy_Carrossel",
+  "texto": "Aprovado ✓",
+  "criado": "2026-12-29T14:09:43.068Z",
+  "perfil": "Gabriel"
+ },
+ {
+  "id": "g2",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o reels de 30/12 (Gabriel)",
+  "ref": "2026-12-30_Gabriel_Reels",
+  "texto": "Antes a venda era somente para o cliente de porta do Brás, hoje vendemos muito mais, e para todo Brasil.",
+  "criado": "2026-12-29T14:07:58.590Z",
+  "perfil": "Gabriel",
+  "feito": "Sua frase virou o gancho do vídeo."
+ },
+ {
+  "id": "g3",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o post de 30/12 (TSX)",
+  "ref": "2026-12-30_Tizzefy_Carrossel",
+  "texto": "Slide 1: \nSobrou estoque de Dezembro?\nNão queime seu preço\n\n3 formas de girar seu estoque sem perder margem\n\nSlide 3:\n\nAs vezes o problema é seu anúncio, não a peça.\n\nO que você não vende na Shein, pode vender no TikTok.",
+  "criado": "2026-12-29T14:05:35.867Z",
+  "perfil": "Gabriel",
+  "feito": "Capa e slide 3 com os seus textos."
+ },
+ {
+  "id": "g4",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o reels de 29/12 (Gabriel)",
+  "ref": "2026-12-29_Gabriel_Reels",
+  "texto": "Não gostei do conteúdo, ficou um pouco vago.\n\nSe no vídeo original tiver alguma comparação que ele faça entre vender em marketplaces e vender no WhatsApp ou loja física, seria bom incluir. Ou até mesmo se tiver alguma pergunta que eu faça para ele sobre o assunto\n\nOu colocar um gancho: Vender WhatsApp x Vender em Marketplaces",
+  "criado": "2026-12-29T13:57:49.911Z",
+  "perfil": "Gabriel",
+  "feito": "Nas entrevistas ninguém fala de WhatsApp, então trocamos pelo trecho do Alexandre (KVG) comparando venda física e venda online. Gancho: \"Venda física x venda online: a confecção precisa escolher?\""
+ },
+ {
+  "id": "g5",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o reels de 28/12 (Gabriel)",
+  "ref": "2026-12-28_Gabriel_Reels",
+  "texto": "Trocar gancho para: Body de R$7,00 vende só uma vez\n\nTrocar legenda para: \n\nFabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para primeira compra, mas é a qualidade que faz o cliente voltar.",
+  "criado": "2026-12-29T13:51:09.009Z",
+  "perfil": "Gabriel",
+  "feito": "Gancho trocado para \"Body de R$ 7,00 vende só uma vez\" e legenda trocada pelo texto que você mandou."
+ },
+ {
+  "id": "g6",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o post de 28/12 (TSX)",
+  "ref": "2026-12-28_Tizzefy_Carrossel",
+  "texto": "Slide 1: As datas que mais vão vender moda em 2027\n\nSlide 2: O anúncio do seu produto precisa estar ativo 30 dias antes da data\n\nÚltimo slide: \n\nEm marketplaces, quem se planeja, vende mais.\n\nCrie seu calendário estratégico de produção e anúncios para 2027.",
+  "criado": "2026-12-29T13:40:53.284Z",
+  "perfil": "Gabriel",
+  "feito": "Textos da capa, do slide 2 e do último slide trocados pelos seus."
+ },
+ {
+  "id": "g8",
+  "seed": true,
+  "tipo": "Aprovação",
+  "post": "o post de 28/12 (TSX)",
+  "ref": "2026-12-28_Tizzefy_Carrossel",
+  "texto": "Aprovado ✓",
+  "criado": "2026-12-29T13:40:34.316Z",
+  "perfil": "Gabriel"
+ },
+ {
+  "id": "g9",
+  "seed": true,
+  "tipo": "Comentário no post",
+  "post": "o post de 18/12 (TSX)",
+  "ref": "2026-12-18_Tizzefy_Carrossel",
+  "texto": "CTA:\n\nQuanto o novo imposto irá te custar?\n\nComente MARGEM que um de nossos especialistas da TSX fará uma análise completa da sua operação, produtos, precificação e margem",
+  "criado": "2026-12-16T15:57:31.217Z",
+  "perfil": "Gabriel",
+  "feito": "Post aprovado. O CTA ficou de fora: a TSX decidiu fechar os posts sem pedir comentário, só com uma frase de conclusão."
+ },
+ {
+  "id": "g10",
+  "seed": true,
+  "tipo": "Aprovação",
+  "post": "o post de 18/12 (TSX)",
+  "ref": "2026-12-18_Tizzefy_Carrossel",
+  "texto": "Aprovado ✓",
+  "criado": "2026-12-16T15:55:18.186Z",
+  "perfil": "Gabriel"
+ },
+ {
+  "id": "g11",
+  "seed": true,
+  "tipo": "Aprovação",
+  "post": "o reels de 15/12 (Gabriel)",
+  "ref": "2026-12-15_Gabriel_Reels",
+  "texto": "Aprovado ✓",
+  "criado": "2026-12-16T15:53:49.446Z",
+  "perfil": "Gabriel"
+ },
+ {
+  "id": "g12",
+  "seed": true,
+  "tipo": "Pedido de ajuste",
+  "post": "o reels de 17/12 (Gabriel)",
+  "ref": "2026-12-17_Gabriel_Reels",
+  "texto": "A legenda no canto inferior direito acredito que no formato do Insta não ficará muito bom, podemos subir um pouco mais a subheadline",
+  "criado": "2026-12-16T15:53:28.380Z",
+  "perfil": "Gabriel",
+  "feito": "Legenda subida no vídeo do cortador."
+ }
+]

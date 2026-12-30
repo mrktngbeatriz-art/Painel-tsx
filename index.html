@@ -157,26 +157,28 @@ const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
 const COR={Reels:'#B65B6C','Vídeo':'#7E3540',Carrossel:'#6B1A38',Post:'#A88E5E',Feed:'#A88E5E',Stories:'#CCB97F',Texto:'#A88E5E'};
 const cor=f=>COR[f]||'#8A6B72';
 const lb=f=>f?`<span class="lb" style="background:${cor(f)};color:${f==='Stories'?'#6B1A38':'#fff'}">${esc(f)}</span>`:'';
-const ST={Ajuste:['Ajuste pedido ✎','#C0392B','#fff'],'A definir':['A definir','#EDE5DC','#8A6B72'],Ideia:['Ideia','#EDE5DC','#6B1A38'],'Aprovação':['Aguardando aprovação','#CCB97F','#6B1A38'],Aprovado:['Aprovado ✓','#2E8B57','#fff'],Ajuste:['Em ajuste','#E4C5CB','#6B1A38'],Produzindo:['Em produção','#E4C5CB','#6B1A38'],Agendado:['Agendado','#B65B6C','#fff'],Postado:['Publicado','#6E8B5A','#fff']};
+const ST={Ajuste:['Ajuste pedido ✎','#C0392B','#fff'],'A definir':['A definir','#EDE5DC','#8A6B72'],Ideia:['Ideia','#EDE5DC','#6B1A38'],'Aprovação':['Aguardando aprovação','#CCB97F','#6B1A38'],Aprovado:['Aprovado ✓','#2E8B57','#fff'],Ajuste:['Em ajuste','#E4C5CB','#6B1A38'],Produzindo:['Em produção','#E4C5CB','#6B1A38'],Agendado:['Agendado','#B65B6C','#fff'],Postado:['Publicado','#6E8B5A','#fff'],Reenviado:['Ajustado · aguardando aprovação','#F3D9A4','#6B1A38']};
 const st=s=>{if(!s)return'';const v=ST[s]||[s,'#EDE5DC','#6B1A38'];return`<span class="st" style="background:${v[1]};color:${v[2]}">${esc(v[0])}</span>`};
 const WD=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 let D={},X={},TAB='inicio',ITEMS=[],WEEK=null,VIEW='semana',FEEDP='Tizzefy';
 
 const LS='tsx_respostas_v1';
+let SEED=[];
 const ShimDB={_subs:[],
- _all(){try{return JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){return []}},
+ _local(){try{return JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){return []}},
+ _all(){const l=this._local();const k=new Set(l.map(x=>(x.ref||'')+'|'+(x.texto||'').trim()));return SEED.filter(s=>!k.has((s.ref||'')+'|'+(s.texto||'').trim())).concat(l)},
  _save(a){try{localStorage.setItem(LS,JSON.stringify(a))}catch(e){};this._emit()},
  _emit(){const a=this._all().sort((x,y)=>(y.criado||'').localeCompare(x.criado||''));this._subs.forEach(f=>f({docs:a.map(d=>({id:d.id,data:()=>d}))}))},
  collection(){const S=this;const q={orderBy(){return q},limit(){return q},
   onSnapshot(f){S._subs.push(f);setTimeout(()=>S._emit(),0);return ()=>{}},
   async add(o){const body=new URLSearchParams({'form-name':'respostas',tipo:o.tipo||'',item:o.post||'',ref:o.ref||'',texto:o.texto||'',quando:o.criado||new Date().toISOString()});
    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()});
-   if(!r.ok)throw new Error('envio');const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);const a=S._all();a.push({...o,id});S._save(a);return {id}},
-  doc(id){return {async delete(){S._save(S._all().filter(x=>x.id!==id))}}}};return q}};
+   if(!r.ok)throw new Error('envio');const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);const a=S._local();a.push({...o,id});S._save(a);return {id}},
+  doc(id){return {async delete(){S._save(S._local().filter(x=>x.id!==id))}}}};return q}};
 let STAT={};let ASSETS=null,DB=null,USER=null,CANWRITE=null,IDEIAS=[],NOTAS={},dbState='carregando';
 
 function j(u){return fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}))}
-Promise.all([j('data.json'),j('extra.json')]).then(([d,x])=>{D=d||{};X=x||{};boot()});
+Promise.all([j('data.json'),j('extra.json'),fetch('respostas.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,x,s])=>{D=d||{};X=x||{};SEED=Array.isArray(s)?s:[];boot();ShimDB._emit()});
 
 /* ---------- banco: ideias e notas que o cliente manda pra IA ---------- */
 (async()=>{
@@ -184,7 +186,7 @@ Promise.all([j('data.json'),j('extra.json')]).then(([d,x])=>{D=d||{};X=x||{};boo
   if(!DB){dbState='off';render();return}
   try{CANWRITE=USER?await USER.can('data.write'):null}catch(e){CANWRITE=null}
   const tm=setTimeout(()=>{if(dbState==='carregando'){dbState='lento';render()}},10000);
-  DB.collection('ideias').orderBy('criado','desc').limit(200).onSnapshot(s=>{clearTimeout(tm);dbState='on';IDEIAS=s.docs.map(d=>({id:d.id,...d.data()}));NOTAS={};STAT={};IDEIAS.filter(i=>i.ref).forEach(i=>{(NOTAS[i.ref]=NOTAS[i.ref]||[]).push(i);if(!STAT[i.ref]&&(i.tipo==='Aprovação'||i.tipo==='Pedido de ajuste'))STAT[i.ref]=i.tipo==='Aprovação'?'Aprovado':'Ajuste'});render()},e=>{clearTimeout(tm);dbState='off';render()});
+  DB.collection('ideias').orderBy('criado','desc').limit(200).onSnapshot(s=>{clearTimeout(tm);dbState='on';IDEIAS=s.docs.map(d=>({id:d.id,...d.data()}));NOTAS={};STAT={};IDEIAS.filter(i=>i.ref).forEach(i=>{(NOTAS[i.ref]=NOTAS[i.ref]||[]).push(i);if(!i.seed&&!STAT[i.ref]&&(i.tipo==='Aprovação'||i.tipo==='Pedido de ajuste'))STAT[i.ref]=i.tipo==='Aprovação'?'Aprovado':'Ajuste'});render()},e=>{clearTimeout(tm);dbState='off';render()});
 })();
 const podeGravar=()=>DB&&dbState!=='off'&&CANWRITE!==false;
 
@@ -209,8 +211,8 @@ function boot(){
   WEEK=semanas.find(w=>w>=mondayOf(today))||semanas[0]||mondayOf(today);
   render();
 }
-const pendV=()=>(X.videos||[]).filter(v=>eff(v)==='Aprovação').length;
-const pendF=()=>ITEMS.filter(p=>!p.vaga&&p.perfil!=='Gabriel'&&eff(p)==='Aprovação').length;
+const pendV=()=>(X.videos||[]).filter(v=>['Aprovação','Reenviado'].includes(eff(v))).length;
+const pendF=()=>ITEMS.filter(p=>!p.vaga&&p.perfil!=='Gabriel'&&['Aprovação','Reenviado'].includes(eff(p))).length;
 function renderTabs(){
   const pv=pendV();
   const T=[['inicio','Início'],['semanas','Calendário'],['videos','Vídeos'+(pv?`<span class="n">${pv}</span>`:'')],['feed','Prévia do feed'],['ia','Alimentar a IA ✦'],['docs','Documentos']];
@@ -256,7 +258,7 @@ function render(){
     h+=`</div></div>`;
     h+=`<div class="card idea" style="cursor:pointer" data-tab="ia"><div class="q">novo ✦</div><b style="font-family:'Inter Tight';font-size:18px;color:var(--v);letter-spacing:-.03em">Alimente a IA com ideias de vocês</b><div class="s" style="font-size:13px;color:var(--v2);margin-top:4px">Novidades, bastidores, dúvidas dos clientes, referências. Tudo que vocês mandarem vira matéria-prima pros carrosséis e vídeos.</div></div>`;
     const RESP=IDEIAS.filter(i=>i.tipo==='Aprovação'||i.tipo==='Pedido de ajuste'||i.tipo==='Comentário no post').slice(0,40);
-    if(RESP.length)h+=`<h2>Respostas no painel</h2><p class="lead">Aprovações, ajustes e comentários, do mais novo pro mais antigo.</p>${RESP.map(n=>`<div class="card idea" style="padding:12px;margin-bottom:8px"><div class="note" style="margin:0 0 4px">${n.tipo==='Aprovação'?'✓ Aprovado':n.tipo==='Pedido de ajuste'?'✎ Ajuste pedido':'Comentário'} · ${new Date(n.criado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}${podeGravar()?` <button class="btn aj" data-del="${esc(n.id)}" style="padding:2px 10px;font-size:11px;margin-left:6px">apagar</button>`:''}</div><b style="color:var(--v);font-size:14px">${esc(n.post||'')}</b>${n.tipo!=='Aprovação'?`<div class="pre" style="margin-top:6px">${esc(n.texto||'')}</div>`:''}</div>`).join('')}`;
+    if(RESP.length)h+=`<h2>Respostas no painel</h2><p class="lead">Aprovações, ajustes e comentários, do mais novo pro mais antigo.</p>${RESP.map(n=>`<div class="card idea" style="padding:12px;margin-bottom:8px"><div class="note" style="margin:0 0 4px">${n.tipo==='Aprovação'?'✓ Aprovado':n.tipo==='Pedido de ajuste'?'✎ Ajuste pedido':'Comentário'} · ${new Date(n.criado).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}${podeGravar()&&!n.seed?` <button class="btn aj" data-del="${esc(n.id)}" style="padding:2px 10px;font-size:11px;margin-left:6px">apagar</button>`:''}</div><b style="color:var(--v);font-size:14px">${esc(n.post||'')}</b>${n.tipo!=='Aprovação'?`<div class="pre" style="margin-top:6px">${esc(n.texto||'')}</div>`:''}${n.feito?`<div style="margin-top:8px;font-size:12.5px;color:#2E6B45;background:#E6F4EA;border-radius:8px;padding:8px 10px"><b>✓ Feito:</b> ${esc(n.feito)}</div>`:''}</div>`).join('')}`;
     const pv=pendV(),pf=pendF();
     if(pv+pf)h+=`<div class="card" style="box-shadow:0 0 0 2px var(--gold)"><b style="color:var(--v);font-family:'Inter Tight';font-size:17px">${pv+pf} ${pv+pf>1?'itens':'item'} aguardando aprovação</b><div class="acts">${pv?'<button class="btn ok" data-tab="videos">Ver vídeos</button>':''}${pf?'<button class="btn aj" data-tab="semanas">Ver calendário</button>':''}</div></div>`;
   }
@@ -363,7 +365,7 @@ function openFeed(i){const f=(X.feed||[])[i];if(!f)return;const imgs=[f.img].con
   modal(`${okPath(f.video)?`<video controls playsinline preload="metadata" poster="${esc(f.img||'')}" src="${esc(f.video)}" style="width:100%;border-radius:12px;background:#000;max-height:70vh;display:block;margin-bottom:8px"></video>`:imgs.map(s=>`<img src="${esc(s)}" alt="">`).join('')}<div style="font-family:'Inter Tight';font-weight:700;font-size:18px;color:var(--v)">${esc(f.tema)}</div><div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap">${lb(f.tipo)}${st(eff(f))}${f.data?`<span class="note" style="margin:0">${dm(f.data)}</span>`:''}</div>${f.legenda?`<div class="pre">${esc(f.legenda)}</div>`:''}${f.status&&eff(f)!=='Postado'?approve(`o post “${f.tema}”`,f.data?` (${dm(f.data)})`:'',kOf(f)):''}`)}
 function openItem(i){const p=ITEMS[i];if(!p)return;const nome=`o ${p.formato==='Reels'?'reels':'post'} de ${dm(p.data)} (${PN(p.perfil)})`;const notas=NOTAS[keyOf(p)]||[];
   modal(`${okPath(p.video)?`<video controls playsinline preload="metadata" poster="${esc(p.img||'')}" src="${esc(p.video)}" style="width:100%;border-radius:12px;background:#000;max-height:70vh;display:block;margin-bottom:8px"></video>`:[p.img].concat(p.slides||[]).filter(okPath).map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join('')}<div class="note" style="margin:0;font-weight:700">${parse(p.data).toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'})}${p.hora?' · '+esc(p.hora):''}</div><div class="pf" style="color:${PCOR(p.perfil)};font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-top:6px">${esc(PN(p.perfil))}</div><div style="font-family:'Inter Tight';font-weight:700;font-size:20px;color:var(--v);margin-top:2px">${p.tema?esc(p.tema):'Tema a definir'}</div><div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">${lb(p.formato)}${st(eff(p))}</div>${p.legenda?`<div class="pre">${esc(p.legenda)}</div>`:''}${okUrl(p.link)?`<div class="acts"><a class="btn gd" href="${esc(p.link)}" target="_blank" rel="noopener">Ver referência ↗</a></div>`:''}${!p.vaga&&eff(p)!=='Postado'?approve(nome,'',kOf(p)):''}
-  ${notas.length?`<div style="margin-top:14px">${notas.map(n=>`<div class="card idea" style="margin-bottom:8px;padding:10px"><div class="note" style="margin:0 0 4px">${esc(n.tipo||'Comentário')} · ${new Date(n.criado).toLocaleDateString('pt-BR')}${podeGravar()?` <button class="btn aj" data-del="${esc(n.id)}" style="padding:2px 10px;font-size:11px;margin-left:6px">apagar</button>`:''}</div><div class="pre" style="margin:0">${esc(n.texto)}</div></div>`).join('')}</div>`:''}
+  ${notas.length?`<div style="margin-top:14px">${notas.map(n=>`<div class="card idea" style="margin-bottom:8px;padding:10px"><div class="note" style="margin:0 0 4px">${esc(n.tipo||'Comentário')} · ${new Date(n.criado).toLocaleDateString('pt-BR')}${podeGravar()&&!n.seed?` <button class="btn aj" data-del="${esc(n.id)}" style="padding:2px 10px;font-size:11px;margin-left:6px">apagar</button>`:''}</div><div class="pre" style="margin:0">${esc(n.texto)}</div>${n.feito?`<div style="margin-top:8px;font-size:12.5px;color:#2E6B45;background:#E6F4EA;border-radius:8px;padding:8px 10px"><b>✓ Feito:</b> ${esc(n.feito)}</div>`:''}</div>`).join('')}</div>`:''}
   ${p.vaga?'':`<div class="frm" style="margin-top:12px"><label for="ntxt">Comentário ou ajuste</label><textarea id="ntxt" data-ref="${esc(keyOf(p))}" data-nome="${esc(nome)}" style="min-height:80px" placeholder="o que vocês querem ajustar nesse post?"></textarea><div class="acts"><button class="btn aj" id="nsend">Enviar comentário</button></div></div>`}`)}
 
 </script>
