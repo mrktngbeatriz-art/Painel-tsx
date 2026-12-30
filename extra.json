@@ -334,22 +334,6 @@
    "status": "Aprovação"
   },
   {
-   "data": "2026-12-28",
-   "perfil": "Tizzefy",
-   "tipo": "Carrossel",
-   "tema": "As datas que mais vão vender moda em 2027",
-   "img": "feed/s3-cal-1.jpg",
-   "slides": [
-    "feed/s3-cal-2.jpg",
-    "feed/s3-cal-3.jpg",
-    "feed/s3-cal-4.jpg",
-    "feed/s3-cal-5.jpg",
-    "feed/s3-cal-6.jpg"
-   ],
-   "legenda": "Semana 3 · segunda, 28/12 · 18h\n\nAs datas que vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nEm moda, a peça precisa estar no ar 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm moda, quem vende na data produziu antes dela.\n\n#marketplace #confeccao #calendario2027 #ecommerce",
-   "status": "Aprovado"
-  },
-  {
    "data": "2026-12-30",
    "perfil": "Gabriel",
    "tipo": "Reels",
@@ -384,6 +368,22 @@
    "video": "reels/g2/s3-body.mp4",
    "legenda": "Semana 3 · quinta, 31/12 · 18h\n\nFabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para a primeira compra, mas é a qualidade que faz o cliente voltar.",
    "status": "Reenviado"
+  },
+  {
+   "data": "2026-12-31",
+   "perfil": "Tizzefy",
+   "tipo": "Carrossel",
+   "tema": "As datas que mais vão vender moda em 2027",
+   "img": "feed/s3-cal-1.jpg",
+   "slides": [
+    "feed/s3-cal-2.jpg",
+    "feed/s3-cal-3.jpg",
+    "feed/s3-cal-4.jpg",
+    "feed/s3-cal-5.jpg",
+    "feed/s3-cal-6.jpg"
+   ],
+   "legenda": "Semana 3 · quinta, 31/12 · 18h · Carrossel (6 slides)\n\nAs datas que mais vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nO anúncio do seu produto precisa estar ativo 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm marketplaces, quem se planeja vende mais.\n\n#marketplace #confeccao #calendario2027 #ecommerce",
+   "status": "Aprovado"
   },
   {
    "data": "2027-01-01",
@@ -654,22 +654,6 @@
    "legenda": "Semana 2 · domingo, 27/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nPrejuízo no começo do marketplace ou aluguel de ponto no Brás: qual pesa mais?"
   },
   {
-   "data": "2026-12-28",
-   "perfil": "Tizzefy",
-   "formato": "Carrossel",
-   "tema": "As datas que mais vão vender moda em 2027",
-   "status": "Aprovado",
-   "img": "feed/s3-cal-1.jpg",
-   "slides": [
-    "feed/s3-cal-2.jpg",
-    "feed/s3-cal-3.jpg",
-    "feed/s3-cal-4.jpg",
-    "feed/s3-cal-5.jpg",
-    "feed/s3-cal-6.jpg"
-   ],
-   "legenda": "Semana 3 · segunda, 28/12 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nAs datas que vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nEm moda, a peça precisa estar no ar 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm moda, quem vende na data produziu antes dela.\n\n#marketplace #confeccao #calendario2027 #ecommerce"
-  },
-  {
    "data": "2026-12-30",
    "perfil": "Gabriel",
    "formato": "Reels",
@@ -704,6 +688,22 @@
    "img": "reels/g2/s3-body-capa.jpg",
    "video": "reels/g2/s3-body.mp4",
    "legenda": "Semana 3 · quinta, 31/12 · 18h · Reels @gabrielgomesecom\n\nLEGENDA\n\nFabricar e vender um produto sem qualidade, focando apenas no preço, não só compromete sua margem de lucro, como também dificulta a fidelização e a recompra dos seus clientes.\n\nPreço baixo pode atrair para a primeira compra, mas é a qualidade que faz o cliente voltar."
+  },
+  {
+   "data": "2026-12-31",
+   "perfil": "Tizzefy",
+   "formato": "Carrossel",
+   "tema": "As datas que mais vão vender moda em 2027",
+   "status": "Aprovado",
+   "img": "feed/s3-cal-1.jpg",
+   "slides": [
+    "feed/s3-cal-2.jpg",
+    "feed/s3-cal-3.jpg",
+    "feed/s3-cal-4.jpg",
+    "feed/s3-cal-5.jpg",
+    "feed/s3-cal-6.jpg"
+   ],
+   "legenda": "Semana 3 · quinta, 31/12 · 18h · Carrossel (6 slides)\n\nLEGENDA\n\nAs datas que mais vão vender moda em 2027 já estão no calendário. A produção é que ainda não está.\n\nO anúncio do seu produto precisa estar ativo 30 dias antes da data. Na semana da data, já é tarde: o anúncio ainda não ganhou relevância e o estoque não chega a tempo.\n\nArrasta pro lado e veja as datas do ano inteiro, mês a mês.\n\nEm marketplaces, quem se planeja vende mais.\n\n#marketplace #confeccao #calendario2027 #ecommerce"
   },
   {
    "data": "2027-01-01",
